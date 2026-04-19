@@ -33,4 +33,5 @@ Tanta University
 Pre-Master in Human Geography (GIS)
 📬 Contact Me
 📧 Email: UG_31110352@art.tanta.edu.eg
+📧LinkedIn:https://www.linkedin.com/in/rehab-sherif-784295294?utm_source=share_via&utm_content=profile&utm_medium=member_android
 📍 Location: Tanta, Egypt
